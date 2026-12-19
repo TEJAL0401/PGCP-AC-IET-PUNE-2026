@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Net\\Employee_Management_System_Win\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{214FB8FF-BDA3-4FA6-9788-367299FC00A4}|..\\EmployeeLibrary\\EmployeeLibrary.csproj|d:\\.net\\employeelibrary\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214FB8FF-BDA3-4FA6-9788-367299FC00A4}|..\\EmployeeLibrary\\EmployeeLibrary.csproj|d:\\.net\\employeelibrary\\employeemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{214FB8FF-BDA3-4FA6-9788-367299FC00A4}|..\\EmployeeLibrary\\EmployeeLibrary.csproj|d:\\.net\\employeelibrary\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DCF8CB-BF0E-4CD3-B04C-3620A879DBBA}|Employee_Management_System_Win.csproj|d:\\.net\\employee_management_system_win\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D0DCF8CB-BF0E-4CD3-B04C-3620A879DBBA}|Employee_Management_System_Win.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\.Net\\EmployeeLibrary\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeLibrary\\AuthService.cs",
+              "ToolTip": "D:\\.Net\\EmployeeLibrary\\AuthService.cs",
+              "RelativeToolTip": "..\\EmployeeLibrary\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:37:00.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeManager.cs",
+              "DocumentMoniker": "D:\\.Net\\EmployeeLibrary\\EmployeeManager.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeLibrary\\EmployeeManager.cs",
+              "ToolTip": "D:\\.Net\\EmployeeLibrary\\EmployeeManager.cs",
+              "RelativeToolTip": "..\\EmployeeLibrary\\EmployeeManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:36:23.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\.Net\\EmployeeLibrary\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\EmployeeLibrary\\Employee.cs",
+              "ToolTip": "D:\\.Net\\EmployeeLibrary\\Employee.cs",
+              "RelativeToolTip": "..\\EmployeeLibrary\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:35:33.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\.Net\\Employee_Management_System_Win\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\.Net\\Employee_Management_System_Win\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:34:06.282Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

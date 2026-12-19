@@ -1,0 +1,6 @@
+D:\.Net\Employee_Management_System\EmployeeLibrary\bin\Debug\EmployeeLibrary.dll
+D:\.Net\Employee_Management_System\EmployeeLibrary\bin\Debug\EmployeeLibrary.pdb
+D:\.Net\Employee_Management_System\EmployeeLibrary\obj\Debug\EmployeeLibrary.csproj.AssemblyReference.cache
+D:\.Net\Employee_Management_System\EmployeeLibrary\obj\Debug\EmployeeLibrary.csproj.CoreCompileInputs.cache
+D:\.Net\Employee_Management_System\EmployeeLibrary\obj\Debug\EmployeeLibrary.dll
+D:\.Net\Employee_Management_System\EmployeeLibrary\obj\Debug\EmployeeLibrary.pdb

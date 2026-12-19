@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\bin",
+    "\\Controllers",
+    "\\Migrations",
+    "\\Models",
+    "\\obj",
+    "\\Views"
+  ],
+  "SelectedNode": "\\obj\\DemoCrud11.csproj.nuget.dgspec.json",
+  "PreviewInSolutionExplorer": false
+}

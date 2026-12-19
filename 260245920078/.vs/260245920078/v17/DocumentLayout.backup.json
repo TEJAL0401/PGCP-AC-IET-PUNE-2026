@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.Net\\260245920078\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|d:\\.net\\260245920078\\democurd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|solutionrelative:democurd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|d:\\.net\\260245920078\\democurd\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|solutionrelative:democurd\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|d:\\.net\\260245920078\\democurd\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|solutionrelative:democurd\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|d:\\.net\\260245920078\\democurd\\models\\patientdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|solutionrelative:democurd\\models\\patientdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|d:\\.net\\260245920078\\democurd\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|solutionrelative:democurd\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|d:\\.net\\260245920078\\democurd\\democurd.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|solutionrelative:democurd\\democurd.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|d:\\.net\\260245920078\\democurd\\migrations\\20260715175552_patienttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A870164-DF2B-46C8-9B6D-246EAE31C117}|DemoCURD\\DemoCURD.csproj|solutionrelative:democurd\\migrations\\20260715175552_patienttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "D:\\.Net\\260245920078\\DemoCURD\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "DemoCURD\\Controllers\\PatientsController.cs",
+              "ToolTip": "D:\\.Net\\260245920078\\DemoCURD\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "DemoCURD\\Controllers\\PatientsController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwCYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T17:59:46.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260715175552_PatientTable.cs",
+              "DocumentMoniker": "D:\\.Net\\260245920078\\DemoCURD\\Migrations\\20260715175552_PatientTable.cs",
+              "RelativeDocumentMoniker": "DemoCURD\\Migrations\\20260715175552_PatientTable.cs",
+              "ToolTip": "D:\\.Net\\260245920078\\DemoCURD\\Migrations\\20260715175552_PatientTable.cs",
+              "RelativeToolTip": "DemoCURD\\Migrations\\20260715175552_PatientTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T17:55:52.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.Net\\260245920078\\DemoCURD\\Program.cs",
+              "RelativeDocumentMoniker": "DemoCURD\\Program.cs",
+              "ToolTip": "D:\\.Net\\260245920078\\DemoCURD\\Program.cs",
+              "RelativeToolTip": "DemoCURD\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T17:38:34.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.Net\\260245920078\\DemoCURD\\appsettings.json",
+              "RelativeDocumentMoniker": "DemoCURD\\appsettings.json",
+              "ToolTip": "D:\\.Net\\260245920078\\DemoCURD\\appsettings.json",
+              "RelativeToolTip": "DemoCURD\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-15T17:35:09.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PatientDbContext.cs",
+              "DocumentMoniker": "D:\\.Net\\260245920078\\DemoCURD\\Models\\PatientDbContext.cs",
+              "RelativeDocumentMoniker": "DemoCURD\\Models\\PatientDbContext.cs",
+              "ToolTip": "D:\\.Net\\260245920078\\DemoCURD\\Models\\PatientDbContext.cs",
+              "RelativeToolTip": "DemoCURD\\Models\\PatientDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T17:25:37.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\.Net\\260245920078\\DemoCURD\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "DemoCURD\\Models\\Patient.cs",
+              "ToolTip": "D:\\.Net\\260245920078\\DemoCURD\\Models\\Patient.cs",
+              "RelativeToolTip": "DemoCURD\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T17:13:26.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DemoCURD.csproj",
+              "DocumentMoniker": "D:\\.Net\\260245920078\\DemoCURD\\DemoCURD.csproj",
+              "RelativeDocumentMoniker": "DemoCURD\\DemoCURD.csproj",
+              "ToolTip": "D:\\.Net\\260245920078\\DemoCURD\\DemoCURD.csproj",
+              "RelativeToolTip": "DemoCURD\\DemoCURD.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-15T16:52:17.543Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

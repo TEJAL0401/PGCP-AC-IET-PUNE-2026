@@ -1,0 +1,14 @@
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\obj\Debug\net8.0\17_Demo_FormApplication.GeneratedMSBuildEditorConfig.editorconfig
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\obj\Debug\net8.0\17_Demo_FormApplication.AssemblyInfoInputs.cache
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\obj\Debug\net8.0\17_Demo_FormApplication.AssemblyInfo.cs
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\obj\Debug\net8.0\17_Demo_FormApplication.csproj.CoreCompileInputs.cache
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\bin\Debug\net8.0\17_Demo_FormApplication.exe
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\bin\Debug\net8.0\17_Demo_FormApplication.deps.json
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\bin\Debug\net8.0\17_Demo_FormApplication.runtimeconfig.json
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\bin\Debug\net8.0\17_Demo_FormApplication.dll
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\bin\Debug\net8.0\17_Demo_FormApplication.pdb
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\obj\Debug\net8.0\17_Demo_FormApplication.dll
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\obj\Debug\net8.0\refint\17_Demo_FormApplication.dll
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\obj\Debug\net8.0\17_Demo_FormApplication.pdb
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\obj\Debug\net8.0\17_Demo_FormApplication.genruntimeconfig.cache
+D:\.Net\CSharpDemo_2026\17_Demo_FormApplication\obj\Debug\net8.0\ref\17_Demo_FormApplication.dll

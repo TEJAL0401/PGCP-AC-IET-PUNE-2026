@@ -1,0 +1,14 @@
+D:\.Net\CSharpDemo_2026\26_Demo_GC\bin\Debug\net8.0\26_Demo_GC.exe
+D:\.Net\CSharpDemo_2026\26_Demo_GC\bin\Debug\net8.0\26_Demo_GC.deps.json
+D:\.Net\CSharpDemo_2026\26_Demo_GC\bin\Debug\net8.0\26_Demo_GC.runtimeconfig.json
+D:\.Net\CSharpDemo_2026\26_Demo_GC\bin\Debug\net8.0\26_Demo_GC.dll
+D:\.Net\CSharpDemo_2026\26_Demo_GC\bin\Debug\net8.0\26_Demo_GC.pdb
+D:\.Net\CSharpDemo_2026\26_Demo_GC\obj\Debug\net8.0\26_Demo_GC.GeneratedMSBuildEditorConfig.editorconfig
+D:\.Net\CSharpDemo_2026\26_Demo_GC\obj\Debug\net8.0\26_Demo_GC.AssemblyInfoInputs.cache
+D:\.Net\CSharpDemo_2026\26_Demo_GC\obj\Debug\net8.0\26_Demo_GC.AssemblyInfo.cs
+D:\.Net\CSharpDemo_2026\26_Demo_GC\obj\Debug\net8.0\26_Demo_GC.csproj.CoreCompileInputs.cache
+D:\.Net\CSharpDemo_2026\26_Demo_GC\obj\Debug\net8.0\26_Demo_GC.dll
+D:\.Net\CSharpDemo_2026\26_Demo_GC\obj\Debug\net8.0\refint\26_Demo_GC.dll
+D:\.Net\CSharpDemo_2026\26_Demo_GC\obj\Debug\net8.0\26_Demo_GC.pdb
+D:\.Net\CSharpDemo_2026\26_Demo_GC\obj\Debug\net8.0\26_Demo_GC.genruntimeconfig.cache
+D:\.Net\CSharpDemo_2026\26_Demo_GC\obj\Debug\net8.0\ref\26_Demo_GC.dll

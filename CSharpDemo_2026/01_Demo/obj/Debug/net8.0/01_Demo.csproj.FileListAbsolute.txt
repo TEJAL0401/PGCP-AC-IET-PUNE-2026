@@ -1,0 +1,14 @@
+D:\.Net\CSharpDemo_2026\01_Demo\bin\Debug\net8.0\01_Demo.exe
+D:\.Net\CSharpDemo_2026\01_Demo\bin\Debug\net8.0\01_Demo.deps.json
+D:\.Net\CSharpDemo_2026\01_Demo\bin\Debug\net8.0\01_Demo.runtimeconfig.json
+D:\.Net\CSharpDemo_2026\01_Demo\bin\Debug\net8.0\01_Demo.dll
+D:\.Net\CSharpDemo_2026\01_Demo\bin\Debug\net8.0\01_Demo.pdb
+D:\.Net\CSharpDemo_2026\01_Demo\obj\Debug\net8.0\01_Demo.GeneratedMSBuildEditorConfig.editorconfig
+D:\.Net\CSharpDemo_2026\01_Demo\obj\Debug\net8.0\01_Demo.AssemblyInfoInputs.cache
+D:\.Net\CSharpDemo_2026\01_Demo\obj\Debug\net8.0\01_Demo.AssemblyInfo.cs
+D:\.Net\CSharpDemo_2026\01_Demo\obj\Debug\net8.0\01_Demo.csproj.CoreCompileInputs.cache
+D:\.Net\CSharpDemo_2026\01_Demo\obj\Debug\net8.0\01_Demo.dll
+D:\.Net\CSharpDemo_2026\01_Demo\obj\Debug\net8.0\refint\01_Demo.dll
+D:\.Net\CSharpDemo_2026\01_Demo\obj\Debug\net8.0\01_Demo.pdb
+D:\.Net\CSharpDemo_2026\01_Demo\obj\Debug\net8.0\01_Demo.genruntimeconfig.cache
+D:\.Net\CSharpDemo_2026\01_Demo\obj\Debug\net8.0\ref\01_Demo.dll

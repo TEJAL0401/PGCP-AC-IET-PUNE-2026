@@ -1,0 +1,3857 @@
+SECTION A – .NET FUNDAMENTALS & RUNTIME (Q1–Q20)
+
+The execution engine of .NET is called:
+A) CTS
+B) CLS
+C) CLR ✅
+D) JIT
+
+IL code is best described as:
+A) Hardware dependent
+B) Platform independent ✅
+C) OS specific
+D) Native code
+
+Which component converts IL to native code at runtime?
+A) Compiler
+B) CLR
+C) JIT Compiler ✅
+D) Loader
+
+An assembly contains:
+A) Only metadata
+B) Only IL
+C) IL + metadata ✅
+D) Source code
+
+Garbage Collection manages:
+A) Stack memory
+B) Heap memory for managed objects ✅
+C) File handles
+D) CPU cycles
+
+CTS stands for:
+A) Common Type System ✅
+B) Common Thread Service
+C) Core Type Specification
+D) Code Type Structure
+
+CLS ensures:
+A) Language interoperability rules ✅
+B) Memory allocation
+C) JIT optimization
+D) Thread scheduling
+
+Managed code executes under:
+A) OS kernel
+B) BIOS
+C) CLR ✅
+D) CPU
+
+Which file extension represents a class library?
+A) .exe
+B) .dll ✅
+C) .cs
+D) .il
+
+Security in .NET primarily operates at:
+A) Hardware level
+B) OS level
+C) CLR level ✅
+D) Compiler level
+
+AppDomain is used for:
+A) UI isolation
+B) Process isolation
+C) Logical isolation within a process ✅
+D) Thread isolation
+
+JIT compilation happens:
+A) At compile time
+B) At install time
+C) On first execution of method ✅
+D) At CLR startup
+
+Metadata does NOT contain:
+A) Type definitions
+B) Method signatures
+C) Source comments ✅
+D) Assembly references
+
+Which language is NOT CLS compliant by default?
+A) C#
+B) VB.NET
+C) C++/CLI
+D) C++ (native) ✅
+
+Strong-named assemblies help in:
+A) UI binding
+B) Versioning and security ✅
+C) Faster execution
+D) Memory optimization
+
+Which component loads assemblies?
+A) JIT
+B) Loader ✅
+C) GC
+D) CTS
+
+Unmanaged code is executed by:
+A) CLR
+B) JIT
+C) OS directly ✅
+D) CTS
+
+Which statement about CLR is TRUE?
+A) It is language specific
+B) It manages memory, security, execution ✅
+C) It replaces OS
+D) It compiles source code
+
+Private assemblies are typically deployed:
+A) In GAC
+B) With application folder ✅
+C) In system32
+D) In registry
+
+GAC is used to store:
+A) Source files
+B) Shared assemblies ✅
+C) Native DLLs
+D) Config files
+
+SECTION B – C# CORE & OOP (Q21–Q45)
+
+A class is a:
+A) Data container
+B) Blueprint for objects ✅
+C) Method group
+D) Namespace
+
+Object creation uses keyword:
+A) alloc
+B) create
+C) new ✅
+D) init
+
+Method overloading depends on:
+A) Return type
+B) Method name only
+C) Parameter list ✅
+D) Access modifier
+
+Constructors are used to:
+A) Destroy objects
+B) Initialize objects ✅
+C) Free memory
+D) Handle exceptions
+
+A destructor is called by:
+A) Developer
+B) CLR
+C) GC ✅
+D) JIT
+
+Properties combine:
+A) Fields and methods ✅
+B) Classes and structs
+C) Interfaces and delegates
+D) Methods and events
+
+Read-only property can be implemented using:
+A) Only setter
+B) Only getter ✅
+C) Static field
+D) Const
+
+Static members belong to:
+A) Object
+B) Method
+C) Class ✅
+D) Assembly
+
+Static constructor is invoked:
+A) For every object
+B) Once per class before use ✅
+C) Explicitly
+D) On GC
+
+Inheritance allows:
+A) Code reuse ✅
+B) Memory reuse only
+C) UI reuse
+D) Thread reuse
+
+Which keyword prevents inheritance?
+A) abstract
+B) static
+C) sealed ✅
+D) private
+
+Method overriding requires base method to be:
+A) static
+B) private
+C) virtual ✅
+D) sealed
+
+Method hiding uses keyword:
+A) override
+B) new ✅
+C) sealed
+D) base
+
+Abstract class can contain:
+A) Only abstract methods
+B) Only concrete methods
+C) Both abstract and concrete methods ✅
+D) No methods
+
+Abstract methods must be:
+A) private
+B) static
+C) overridden in derived class ✅
+D) sealed
+
+Sealed class can be:
+A) Inherited
+B) Instantiated only
+C) Inherited partially
+D) Not inherited ✅
+
+Object Initializer allows:
+A) Method chaining
+B) Property initialization without constructor parameters ✅
+C) Lazy loading
+D) Reflection
+
+IDisposable is used to:
+A) Handle exceptions
+B) Release unmanaged resources ✅
+C) Manage GC
+D) Create threads
+
+Dispose method is typically called via:
+A) Destructor
+B) finally block / using statement ✅
+C) GC
+D) JIT
+
+Using statement ensures:
+A) Faster execution
+B) Automatic Dispose call ✅
+C) Thread safety
+D) Memory pinning
+ 
+Access specifier allowing derived class access:
+A) private
+B) internal
+C) protected ✅
+D) sealed
+
+Which supports multiple inheritance?
+A) Class
+B) Struct
+C) Interface ✅
+D) Abstract class
+
+Explicit interface implementation is useful when:
+A) Improving speed
+B) Resolving method name conflicts ✅
+C) Avoiding inheritance
+D) Using LINQ
+
+Operator overloading methods must be:
+A) virtual
+B) private
+C) static ✅
+D) abstract
+
+Which operator cannot be overloaded?
+A) +
+B) ==
+C) []
+D) . (dot) ✅
+
+SECTION C – ADVANCED C#, LINQ, THREADING (Q46–Q70)
+
+struct is a:
+A) Reference type
+B) Value type ✅
+C) Interface
+D) Delegate
+
+enum represents:
+A) Collection
+B) Constants set ✅
+C) Object
+D) Method
+
+Nullable value types use:
+A) ??
+B) ? ✅
+C) ref
+D) out
+
+?? operator is called:
+A) Null check
+B) Null coalescing ✅
+C) Conditional
+D) Casting
+
+Jagged arrays are:
+A) Rectangular arrays
+B) Arrays of arrays ✅
+C) Fixed arrays
+D) Linked lists
+
+Generics primarily improve:
+A) UI
+B) Type safety ✅ 
+C) GC speed
+D) Security
+
+Generic constraints restrict:
+A) Runtime behavior
+B) Compile-time type usage ✅
+C) Memory allocation
+D) Threading
+
+ICollection<T> supports:
+A) Indexing
+B) Key-value access
+C) Add/Remove operations ✅
+D) Sorting
+u
+IDictionary stores data as:
+A) List
+B) Stack
+C) Queue
+D) Key-value pairs ✅
+
+Delegates are:
+A) Classes
+B) Method references ✅
+C) Interfaces
+D) Events
+
+Multicast delegate invocation order is:
+A) Random
+B) Parallel
+C) Sequential in order added ✅
+D) Reverse
+
+Action delegate:
+A) Returns value
+B) Returns void ✅
+C) Takes no parameters
+D) Is async
+
+Func delegate always:
+A) Returns void
+B) Returns value ✅
+C) Throws exception
+D) Is generic-less
+
+Lambda expressions are:
+A) Named methods
+B) Anonymous functions ✅
+C) Interfaces
+D) Threads
+
+LINQ stands for:
+A) Logical Integrated Query
+B) Language Integrated Query ✅
+C) Linked Query
+D) Linear Query
+
+Deferred execution means query executes:
+A) At declaration
+B) At enumeration ✅
+C) At compile time
+D) Immediately
+
+PLINQ is best for:
+A) IO-bound work
+B) CPU-bound parallel work ✅
+C) UI threads
+D) Network calls
+
+Exception handling keywords include:
+A) try, throw, catch, finally ✅
+B) if, else
+C) using
+D) lock
+
+finally block executes:
+A) Only on exception
+B) Only on success
+C) Always ✅
+D) Never
+
+Custom exceptions should inherit from:
+A) Object
+B) Error
+C) Exception ✅
+D) Application
+
+Events internally use:
+A) Interfaces
+B) Delegates ✅
+C) Classes
+D) Tasks
+
+Reflection allows:
+A) Compile-time inspection
+B) Runtime type discovery ✅
+C) GC tuning
+D) JIT replacement
+
+File I/O in .NET is under namespace:
+A) System.Net
+B) System.IO ✅
+C) System.Text
+D) System.Data
+
+Thread synchronization keyword:
+A) await
+B) async
+C) lock ✅
+D) yield
+
+async/await is built on:
+A) Threads
+B) Tasks ✅
+C) Delegates
+D) Events
+
+SECTION D – ASP.NET CORE, EF, WEB API, REACT (Q71–Q100)
+
+MVC stands for:
+A) Model View Controller ✅
+B) Main View Component
+C) Managed View Class
+D) Module View Control
+
+Controller handles:
+A) UI rendering
+B) User requests ✅
+C) DB schema
+D) Routing only
+
+Action methods return:
+A) void only
+B) IActionResult / ActionResult ✅
+C) Model only
+D) View only
+
+[HttpPost] attribute handles:
+A) GET requests
+B) POST requests ✅
+C) PUT requests
+D) DELETE requests
+
+ViewBag is:
+A) Strongly typed
+B) Dynamic data container ✅
+C) Session storage
+D) Database cache
+
+Data Annotations are used for:
+A) Routing
+B) Validation ✅
+C) Logging
+D) Caching
+
+TempData persists data:
+A) For entire session
+B) Across one redirect ✅
+C) Forever
+D) In database
+
+Partial views are used for:
+A) Security
+B) Reusable UI components ✅
+C) Routing
+D) Validation
+
+Filters address:
+A) Routing
+B) Cross-cutting concerns ✅
+C) UI layout
+D) DB access
+
+AntiForgeryToken prevents:
+A) XSS
+B) SQL Injection
+C) CSRF attacks ✅
+D) CORS
+
+Entity Framework is:
+A) ORM ✅
+B) UI framework
+C) Web server
+D) Compiler
+
+DbContext represents:
+A) Table
+B) Unit of Work + Change Tracker ✅
+C) View
+D) Controller
+
+Code First approach means:
+A) DB first
+B) Code generates DB ✅
+C) Stored procedures only
+D) No migrations
+
+Migrations handle:
+A) Data transfer
+B) Schema evolution ✅
+C) UI changes
+D) Routing
+
+Fluent API is preferred when:
+A) Simple mapping
+B) Complex configurations ✅
+C) No relationships
+D) LINQ not used
+
+Web API returns:
+A) Views
+B) HTML
+C) HTTP responses ✅
+D) Razor pages
+
+REST APIs are:
+A) Stateful
+B) Stateless ✅
+C) Session based
+D) UI driven
+
+HTTP GET is used to:
+A) Create resource
+B) Update resource
+C) Retrieve resource ✅
+D) Delete resource
+
+CORS is required to:
+A) Encrypt traffic
+B) Allow cross-origin requests ✅
+C) Improve performance
+D) Cache responses
+
+Newtonsoft.Json is used for:
+A) Routing
+B) Serialization/deserialization ✅
+C) Authentication
+D) Validation
+
+React is primarily responsible for:
+A) Database access
+B) Client-side UI & state ✅
+C) Business logic
+D) API hosting
+
+Web API + React architecture follows:
+A) Monolithic
+B) Client-server separation ✅
+C) Desktop model
+D) SOA only
+
+IActionResult allows returning:
+A) Only JSON
+B) Only Views
+C) Multiple HTTP response types ✅
+D) Only strings
+
+Authentication in MVC can be implemented using:
+A) Forms authentication ✅
+B) LINQ
+C) Reflection
+D) GC
+
+Authorization attribute is:
+A) [Validate]
+B) [Authorize] ✅
+C) [Secure]
+D) [Login]
+
+Razor Pages are:
+A) Replacement for MVC
+B) Page-based programming model ✅
+C) API controllers
+D) React components
+
+Routing maps:
+A) Views to Models
+B) URLs to actions ✅
+C) DB to entities
+D) Files to folders
+
+404 error indicates:
+A) Server error
+B) Unauthorized
+C) Resource not found ✅
+D) Bad request
+
+Bundling and Minification improve:
+A) Security
+B) Performance ✅
+C) Validation
+D) Logging
+
+MVC request lifecycle starts with:
+A) Controller
+B) View
+C) Routing engine ✅
+D) Model
+
+
+
+---------------------------------------------------------------------------------------
+
+SECTION 1: .NET FRAMEWORK, CLR, IL, ASSEMBLIES
+
+Q1. The Common Language Runtime (CLR) is responsible for which of the following?
+A) Compiling C# source code
+B) Managing memory, security, and execution
+C) Designing user interfaces
+D) Managing database connections
+
+Answer: B
+
+Q2. Intermediate Language (IL) code is generated by:
+A) JIT Compiler
+B) CLR
+C) Language compiler
+D) Operating system
+
+Answer: C
+
+Q3. Which component converts IL into native machine code?
+A) CLR Loader
+B) CTS
+C) JIT Compiler
+D) Garbage Collector
+
+Answer: C
+
+Q4. An assembly in .NET contains:
+A) Only source code
+B) Only metadata
+C) IL code and metadata
+D) Native machine code only
+
+Answer: C
+
+Q5. Which type of assembly is stored in the Global Assembly Cache (GAC)?
+A) Private assemblies
+B) Dynamic assemblies
+C) Shared assemblies
+D) Satellite assemblies
+
+Answer: C
+
+SECTION 2: .NET VERSIONS, MANAGED CODE, TOOLING
+
+Q6. Managed code is executed under the control of:
+A) BIOS
+B) Operating system directly
+C) CLR
+D) Hardware abstraction layer
+
+Answer: C
+
+Q7. Which .NET implementation is cross-platform by design?
+A) .NET Framework
+B) .NET Core / .NET 6
+C) ASP.NET Web Forms
+D) WPF
+
+Answer: B
+
+Q8. ILDASM is primarily used to:
+A) Compile C# code
+B) Debug runtime memory
+C) Inspect IL and metadata
+D) Deploy applications
+
+Answer: C
+
+Q9. Unmanaged code is executed:
+A) Inside CLR
+B) With garbage collection
+C) Directly by the operating system
+D) Only inside AppDomain
+
+Answer: C
+
+SECTION 3: C# BASICS, CLASSES, METHODS
+
+Q10. A class in C# is best described as:
+A) A memory location
+B) A blueprint for objects
+C) A data structure only
+D) A namespace
+
+Answer: B
+
+Q11. Method overloading is based on:
+A) Return type only
+B) Method name only
+C) Parameter list
+D) Access modifier
+
+Answer: C
+
+Q12. Which keyword allows passing a variable number of arguments to a method?
+A) out
+B) ref
+C) params
+D) var
+
+Answer: C
+
+Q13. Object Initializers are mainly used to:
+A) Improve performance
+B) Initialize properties without constructors
+C) Avoid garbage collection
+D) Enable reflection
+
+Answer: B
+
+Q14. Which of the following is TRUE about destructors?
+A) They are called explicitly
+B) They accept parameters
+C) They are invoked by GC
+D) They can be overloaded
+
+Answer: C
+
+SECTION 4: STATIC MEMBERS & INHERITANCE
+
+Q15. Static members belong to:
+A) Each object
+B) Each thread
+C) The class itself
+D) The assembly
+
+Answer: C
+
+Q16. A static constructor is executed:
+A) For every object creation
+B) Once per class before first use
+C) Only when explicitly called
+D) During garbage collection
+
+Answer: B
+
+Q17. Which keyword prevents a class from being inherited?
+A) abstract
+B) private
+C) sealed
+D) static
+
+Answer: C
+
+Q18. Method overriding requires the base method to be declared as:
+A) static
+B) private
+C) virtual
+D) sealed
+
+Answer: C
+
+Q19. Method hiding in C# uses which keyword?
+A) override
+B) base
+C) new
+D) sealed
+
+Answer: C
+
+SECTION 5: INTERFACES & OPERATOR OVERLOADING
+
+Q20. Interfaces in C# support:
+A) Multiple inheritance
+B) Fields
+C) Constructors
+D) Destructors
+
+Answer: A
+
+Q21. Explicit interface implementation is mainly used to:
+A) Improve execution speed
+B) Resolve method name conflicts
+C) Avoid inheritance
+D) Enable garbage collection
+
+Answer: B
+
+Q22. Operator overloading methods must be declared as:
+A) virtual
+B) abstract
+C) static
+D) private
+
+Answer: C
+
+SECTION 6: VALUE TYPES, ARRAYS, NULLABLES
+
+Q23. Which of the following is a value type?
+A) class
+B) interface
+C) struct
+D) delegate
+
+Answer: C
+
+Q24. Nullable value types are represented using:
+A) ??
+B) ?
+C) ref
+D) out
+
+Answer: B
+
+Q25. Jagged arrays are:
+A) Fixed rectangular arrays
+B) Multidimensional arrays
+C) Arrays of arrays
+D) Linked lists
+
+Answer: C
+
+SECTION 7: GENERICS & COLLECTIONS
+
+Q26. The main advantage of generics is:
+A) Faster execution
+B) Reduced code size
+C) Compile-time type safety
+D) Automatic threading
+
+Answer: C
+
+Q27. Which collection stores key-value pairs?
+A) List
+B) Stack
+C) Queue
+D) Dictionary
+
+Answer: D
+
+Q28. ICollection<T> primarily supports:
+A) Indexing
+B) Sorting
+C) Add and Remove operations
+D) Key lookup
+
+Answer: C
+
+SECTION 8: DELEGATES, LAMBDAS
+
+Q29. Delegates in C# are:
+A) Data containers
+B) Method references
+C) Classes
+D) Interfaces
+
+Answer: B
+
+Q30. Multicast delegates execute methods:
+A) In parallel
+B) Randomly
+C) Sequentially in order added
+D) Based on priority
+
+Answer: C
+
+Q31. Lambda expressions are:
+A) Named methods
+B) Anonymous functions
+C) Interfaces
+D) Threads
+
+Answer: B
+
+SECTION 9: EXCEPTIONS & EVENTS
+
+Q32. Which block always executes in exception handling?
+A) try
+B) catch
+C) finally
+D) throw
+
+Answer: C
+
+Q33. Custom exceptions should inherit from:
+A) Object
+B) Error
+C) Exception
+D) Application
+
+Answer: C
+
+Q34. Events internally use:
+A) Interfaces
+B) Delegates
+C) Classes
+D) Tasks
+
+Answer: B
+
+SECTION 10: LINQ & ADVANCED FEATURES
+
+Q35. LINQ stands for:
+A) Logical Integrated Query
+B) Language Integrated Query
+C) Linked Internal Query
+D) Linear Query
+
+Answer: B
+
+Q36. Deferred execution means a LINQ query executes:
+A) When defined
+B) At compile time
+C) When enumerated
+D) When optimized
+
+Answer: C
+
+Q37. PLINQ is most suitable for:
+A) IO-bound operations
+B) UI rendering
+C) CPU-bound parallel processing
+D) Database connections
+
+Answer: C
+
+SECTION 11: THREADING, TASKS, ASYNC
+
+Q38. Which keyword is used to synchronize threads?
+A) async
+B) await
+C) lock
+D) yield
+
+Answer: C
+
+Q39. async/await is built on top of:
+A) Threads
+B) Tasks
+C) Delegates
+D) Events
+
+Answer: B
+
+SECTION 12: ASP.NET MVC CORE
+
+Q40. MVC stands for:
+A) Model View Controller
+B) Main View Component
+C) Managed View Class
+D) Module View Controller
+
+Answer: A
+
+Q41. Controllers in MVC are responsible for:
+A) UI rendering
+B) Handling requests
+C) Database access
+D) State storage
+
+Answer: B
+
+Q42. Data Annotations are mainly used for:
+A) Routing
+B) Validation
+C) Logging
+D) Caching
+
+Answer: B
+
+Q43. TempData persists data:
+A) For application lifetime
+B) For entire session
+C) Across one redirect
+D) Permanently
+
+Answer: C
+
+SECTION 13: ENTITY FRAMEWORK CORE
+
+Q44. Entity Framework is an example of:
+A) Web framework
+B) ORM
+C) Compiler
+D) Web server
+
+Answer: B
+
+Q45. DbContext represents:
+A) A database table
+B) Unit of Work and change tracker
+C) A view
+D) A controller
+
+Answer: B
+
+Q46. Code First approach means:
+A) Database before code
+B) Code generates database
+C) Stored procedures only
+D) No migrations
+
+Answer: B
+
+SECTION 14: WEB API & REACT INTEGRATION
+
+Q47. REST APIs are inherently:
+A) Stateful
+B) Stateless
+C) Session-based
+D) UI-driven
+
+Answer: B
+
+Q48. HTTP GET is used to:
+A) Create resource
+B) Update resource
+C) Retrieve resource
+D) Delete resource
+
+Answer: C
+
+Q49. CORS is required to:
+A) Encrypt data
+B) Allow cross-origin requests
+C) Improve performance
+D) Cache responses
+
+Answer: B
+
+Q50. In MVC + React architecture, React handles:
+A) Database access
+B) Business logic
+C) Client-side UI and state
+D) Authentication storage
+
+Answer: C
+---------------------------------------------------------------------------------------
+
+Session 1: .NET Framework, IL, Assemblies, CLR, CTS, CLS, Security
+Q1.
+
+The primary responsibility of the .NET Framework is to:
+A) Replace the operating system
+B) Provide a runtime environment and class libraries
+C) Act as a database engine
+D) Serve web pages directly
+
+Answer: B
+
+Q2.
+
+Intermediate Language (IL) code generated by .NET compilers is:
+A) Hardware dependent
+B) Platform dependent
+C) Platform independent
+D) OS specific
+
+Answer: C
+
+Q3.
+
+Which component of .NET is responsible for executing managed code?
+A) CTS
+B) CLS
+C) CLR
+D) JIT Compiler
+
+Answer: C
+
+Q4.
+
+Just-In-Time (JIT) compilation converts IL code into:
+A) Bytecode
+B) Native machine code
+C) Source code
+D) Assembly metadata
+
+Answer: B
+
+Q5.
+
+JIT compilation of a method typically occurs:
+A) At application installation
+B) At compile time
+C) When the method is invoked for the first time
+D) When the CLR starts
+
+Answer: C
+
+Q6.
+
+An assembly in .NET primarily contains:
+A) Only source code
+B) Only native machine code
+C) IL code and metadata
+D) Only configuration data
+
+Answer: C
+
+Q7.
+
+Which of the following is a valid .NET assembly type?
+A) Source assembly
+B) Runtime assembly
+C) Private assembly
+D) Kernel assembly
+
+Answer: C
+
+Q8.
+
+The metadata inside an assembly includes:
+A) Comments written in source code
+B) Type definitions and method signatures
+C) CPU register values
+D) Stack frame information
+
+Answer: B
+
+Q9.
+
+Which component is responsible for automatic memory allocation and deallocation?
+A) CTS
+B) JIT Compiler
+C) Garbage Collector
+D) Loader
+
+Answer: C
+
+Q10.
+
+Garbage Collection in .NET primarily operates on:
+A) Stack memory
+B) Heap memory for managed objects
+C) Disk memory
+D) CPU cache
+
+Answer: B
+
+Q11.
+
+Which of the following best describes AppDomain?
+A) A physical process
+B) A lightweight thread
+C) A logical isolation boundary within a process
+D) A security policy file
+
+Answer: C
+
+Q12.
+
+The Common Type System (CTS) is designed to:
+A) Improve UI consistency
+B) Define how data types are declared and used across languages
+C) Control garbage collection
+D) Enforce security permissions
+
+Answer: B
+
+Q13.
+
+Which of the following is ensured by the Common Language Specification (CLS)?
+A) Runtime memory optimization
+B) Language interoperability rules
+C) JIT performance tuning
+D) Assembly loading sequence
+
+Answer: B
+
+Q14.
+
+A language that follows CLS rules guarantees that its public types can be:
+A) Executed faster
+B) Used by other CLS-compliant languages
+C) Loaded without CLR
+D) Compiled without IL
+
+Answer: B
+
+Q15.
+
+Security in the .NET runtime is primarily enforced by:
+A) The operating system kernel
+B) The hardware abstraction layer
+C) The CLR
+D) The compiler only
+
+Answer: C
+
+Q16.
+
+Which of the following is NOT a responsibility of the CLR?
+A) Memory management
+B) Exception handling
+C) Thread management
+D) Source code compilation
+
+Answer: D
+
+Q17.
+
+Managed code differs from unmanaged code because managed code:
+A) Runs only on Windows
+B) Is executed under CLR supervision
+C) Cannot access system resources
+D) Is always slower
+
+Answer: B
+
+Q18.
+
+Which file extension commonly represents a .NET executable assembly?
+A) .cs
+B) .il
+C) .exe
+D) .config
+
+Answer: C
+
+Q19.
+
+A strong-named assembly mainly helps with:
+A) UI rendering
+B) Versioning and security
+C) Faster execution
+D) Reduced memory usage
+
+Answer: B
+
+Q20.
+
+Which statement about Garbage Collection is TRUE?
+A) It immediately frees memory when an object goes out of scope
+B) It runs at fixed time intervals
+C) It automatically reclaims memory for unreachable managed objects
+D) It must be manually triggered for each object
+
+Answer: C
+---------------------------------------------------------------------------------------
+Session 2: .NET Framework Variants, Managed vs Unmanaged Code, Visual Studio, ILDASM
+Q1.
+
+The primary objective of introducing .NET Core (now .NET 6) was to:
+A) Replace C# as a language
+B) Provide a Windows-only runtime
+C) Enable cross-platform development
+D) Eliminate the CLR
+
+Answer: C
+
+Q2.
+
+Which of the following is TRUE about the traditional .NET Framework?
+A) It is cross-platform
+B) It is Windows-specific
+C) It does not use CLR
+D) It does not support C#
+
+Answer: B
+
+Q3.
+
+.NET Core / .NET 6 applications can run on:
+A) Windows only
+B) Linux only
+C) macOS only
+D) Windows, Linux, and macOS
+
+Answer: D
+
+Q4.
+
+Mono is best described as:
+A) A database framework
+B) A Microsoft-only runtime
+C) A cross-platform .NET runtime implementation
+D) A replacement for Visual Studio
+
+Answer: C
+
+Q5.
+
+Xamarin is primarily used for developing:
+A) Desktop applications
+B) Web services
+C) Mobile applications
+D) Database applications
+
+Answer: C
+
+Q6.
+
+Which runtime is typically used internally by Xamarin?
+A) JVM
+B) CLR
+C) Mono runtime
+D) Native OS runtime
+
+Answer: C
+
+Q7.
+
+The key difference between .NET Framework and .NET Core is:
+A) Programming language support
+B) Use of IL
+C) Platform dependency
+D) Assembly format
+
+Answer: C
+
+Q8.
+
+Managed code refers to code that:
+A) Is written only in C#
+B) Executes directly on hardware
+C) Executes under CLR supervision
+D) Cannot access unmanaged resources
+
+Answer: C
+
+Q9.
+
+Unmanaged code is characterized by:
+A) Automatic garbage collection
+B) Execution under CLR
+C) Direct execution by the operating system
+D) Mandatory CLS compliance
+
+Answer: C
+
+Q10.
+
+Which of the following is an example of unmanaged code?
+A) C# code compiled to IL
+B) VB.NET application
+C) Native C++ application
+D) ASP.NET Core application
+
+Answer: C
+
+Q11.
+
+Visual Studio is best classified as:
+A) Runtime environment
+B) Programming language
+C) Integrated Development Environment (IDE)
+D) Compiler only
+
+Answer: C
+
+Q12.
+
+Which of the following activities can be performed using Visual Studio?
+A) Writing and debugging code
+B) Designing UI
+C) Managing project references
+D) All of the above
+
+Answer: D
+
+Q13.
+
+Visual Studio primarily improves developer productivity by providing:
+A) Hardware abstraction
+B) Runtime optimization
+C) Integrated tooling and debugging
+D) Automatic code execution
+
+Answer: C
+
+Q14.
+
+ILDASM is used to:
+A) Compile C# source code
+B) Debug managed memory leaks
+C) Disassemble assemblies into IL
+D) Deploy applications
+
+Answer: C
+
+Q15.
+
+ILDASM allows developers to inspect:
+A) Source comments
+B) Native machine instructions only
+C) IL code and metadata
+D) Database schemas
+
+Answer: C
+
+Q16.
+
+Which file type can be opened using ILDASM?
+A) .cs
+B) .config
+C) .exe or .dll
+D) .json
+
+Answer: C
+
+Q17.
+
+Which statement about managed and unmanaged code interaction is TRUE?
+A) Managed code cannot call unmanaged code
+B) Unmanaged code cannot call managed code
+C) Managed code can interoperate with unmanaged code
+D) Interoperability is not supported
+
+Answer: C
+
+Q18.
+
+Platform Invocation Services (P/Invoke) are used to:
+A) Improve JIT performance
+B) Call unmanaged functions from managed code
+C) Load assemblies dynamically
+D) Implement garbage collection
+
+Answer: B
+
+Q19.
+
+Which tool helps verify that C# code is compiled into IL?
+A) Visual Studio Designer
+B) Task Manager
+C) ILDASM
+D) NuGet
+
+Answer: C
+
+Q20.
+
+From a CCEE perspective, managed code is preferred because it provides:
+A) Manual memory management
+B) Direct hardware access
+C) Runtime services like GC and security
+D) Platform-specific execution
+
+Answer: C
+---------------------------------------------------------------------------------------
+Session 3: Console Applications, Class Libraries, C# Basics, Classes, Methods, Properties
+Q1.
+
+A Console Application in .NET is primarily used to:
+A) Design graphical user interfaces
+B) Execute code via command line interaction
+C) Host web applications
+D) Access databases only
+
+Answer: B
+
+Q2.
+
+A Class Library project in .NET typically generates which output?
+A) .exe
+B) .dll
+C) .config
+D) .json
+
+Answer: B
+
+Q3.
+
+Which keyword is used to include a namespace in a C# file?
+A) import
+B) include
+C) using
+D) require
+
+Answer: C
+
+Q4.
+
+A class in C# is best defined as:
+A) A variable container
+B) A blueprint for creating objects
+C) A method group
+D) A namespace
+
+Answer: B
+
+Q5.
+
+Which of the following correctly creates an object of a class Student?
+A) Student s;
+B) Student s = new Student();
+C) new Student s;
+D) Student();
+
+Answer: B
+
+Q6.
+
+Which of the following is a valid reason to create a Class Library?
+A) To execute an application directly
+B) To share reusable logic across multiple applications
+C) To design UI
+D) To configure CLR
+
+Answer: B
+
+Q7.
+
+In C#, data types are mapped internally using:
+A) CLR
+B) CLS
+C) CTS
+D) JIT
+
+Answer: C
+
+Q8.
+
+Method overloading in C# is based on:
+A) Method name only
+B) Return type
+C) Parameter list (number, type, order)
+D) Access modifier
+
+Answer: C
+
+Q9.
+
+Optional parameters in a method must:
+A) Be placed before required parameters
+B) Be placed after required parameters
+C) Use ref keyword
+D) Use out keyword
+
+Answer: B
+
+Q10.
+
+Named parameters in C# are primarily used to:
+A) Improve execution speed
+B) Improve readability and flexibility of method calls
+C) Enable method overriding
+D) Support generics
+
+Answer: B
+
+Q11.
+
+The params keyword allows a method to:
+A) Accept named parameters
+B) Accept optional parameters
+C) Accept a variable number of arguments
+D) Return multiple values
+
+Answer: C
+
+Q12.
+
+Local functions in C# are functions that:
+A) Are defined inside a namespace
+B) Are defined inside another method
+C) Are defined inside a class only
+D) Are static by default
+
+Answer: B
+
+Q13.
+
+A property in C# is used to:
+A) Replace methods entirely
+B) Expose fields with controlled access
+C) Store multiple values
+D) Perform calculations only
+
+Answer: B
+
+Q14.
+
+A read-only property can be implemented by providing:
+A) Only a setter
+B) Only a getter
+C) Both getter and setter
+D) A private field only
+
+Answer: B
+
+Q15.
+
+Which statement about auto-implemented properties is TRUE?
+A) They require explicit backing fields
+B) They reduce boilerplate code
+C) They cannot have access modifiers
+D) They cannot be read-only
+
+Answer: B
+
+Q16.
+
+Constructors in C# are used to:
+A) Destroy objects
+B) Allocate unmanaged memory
+C) Initialize objects
+D) Handle exceptions
+
+Answer: C
+
+Q17.
+
+Which of the following statements about constructors is TRUE?
+A) Constructors can return values
+B) Constructors have the same name as the class
+C) Constructors must be static
+D) Constructors can be inherited
+
+Answer: B
+
+Q18.
+
+Object Initializers allow:
+A) Method overriding
+B) Property initialization without explicit constructor parameters
+C) Memory deallocation
+D) Reflection
+
+Answer: B
+
+Q19.
+
+A destructor in C# is:
+A) Called explicitly by the programmer
+B) Used to initialize resources
+C) Invoked by the Garbage Collector
+D) Overloaded like methods
+
+Answer: C
+
+Q20.
+
+The primary purpose of implementing IDisposable is to:
+A) Improve performance
+B) Release unmanaged resources deterministically
+C) Avoid garbage collection
+D) Enable inheritance
+
+Answer: B
+---------------------------------------------------------------------------------------
+Session 4: Static Members, Inheritance, Abstract & Sealed Concepts
+Q1.
+
+Static members of a class are associated with:
+A) Each object instance
+B) Each thread
+C) The class itself
+D) The assembly
+
+Answer: C
+
+Q2.
+
+Which of the following can be declared as static?
+A) Constructor with parameters
+B) Instance method
+C) Field shared across all objects
+D) Destructor
+
+Answer: C
+
+Q3.
+
+A static constructor in C# is executed:
+A) Every time an object is created
+B) Once per class before first use
+C) Only when explicitly called
+D) During garbage collection
+
+Answer: B
+
+Q4.
+
+Which statement about static constructors is TRUE?
+A) They can take parameters
+B) They can be overloaded
+C) They cannot have access modifiers
+D) They are called manually
+
+Answer: C
+
+Q5.
+
+Static classes in C# can:
+A) Be instantiated
+B) Be inherited
+C) Contain only static members
+D) Contain instance constructors
+
+Answer: C
+
+Q6.
+
+Inheritance in C# primarily supports:
+A) Code reuse
+B) Memory reuse only
+C) UI reuse
+D) Thread reuse
+
+Answer: A
+
+Q7.
+
+Which access specifier allows members to be accessed only within the same class?
+A) public
+B) protected
+C) internal
+D) private
+
+Answer: D
+
+Q8.
+
+Which access specifier allows access within the class and its derived classes?
+A) private
+B) protected
+C) internal
+D) public
+
+Answer: B
+
+Q9.
+
+Constructor chaining in inheritance ensures that:
+A) Derived constructor executes before base constructor
+B) Base constructor executes before derived constructor
+C) Constructors execute in random order
+D) Only derived constructor executes
+
+Answer: B
+
+Q10.
+
+Method overriding in C# requires the base class method to be declared as:
+A) static
+B) private
+C) virtual
+D) sealed
+
+Answer: C
+
+Q11.
+
+Which keyword is used in the derived class to override a base class method?
+A) new
+B) base
+C) override
+D) sealed
+
+Answer: C
+
+Q12.
+
+Method hiding is achieved using the keyword:
+A) override
+B) abstract
+C) new
+D) virtual
+
+Answer: C
+
+Q13.
+
+Which statement correctly differentiates overriding from hiding?
+A) Overriding is resolved at compile time
+B) Hiding supports polymorphism
+C) Overriding supports runtime polymorphism
+D) Hiding requires virtual methods
+
+Answer: C
+
+Q14.
+
+A sealed method in C# means:
+A) The method cannot be called
+B) The method cannot be overridden further
+C) The method must be static
+D) The method must be abstract
+
+Answer: B
+
+Q15.
+
+An abstract class:
+A) Can be instantiated
+B) Cannot contain concrete methods
+C) May contain abstract and non-abstract methods
+D) Must be sealed
+
+Answer: C
+
+Q16.
+
+Abstract methods must be:
+A) static
+B) private
+C) implemented in derived classes
+D) sealed
+
+Answer: C
+
+Q17.
+
+Which of the following is TRUE about abstract classes?
+A) They support multiple inheritance
+B) They can contain constructors
+C) They cannot contain fields
+D) They cannot have access modifiers
+
+Answer: B
+
+Q18.
+
+A sealed class in C# is used when:
+A) Multiple inheritance is required
+B) Further inheritance must be prevented
+C) Runtime polymorphism is required
+D) Performance optimization is needed
+
+Answer: B
+
+Q19.
+
+Which of the following classes CANNOT be inherited?
+A) abstract class
+B) base class
+C) sealed class
+D) partial class
+
+Answer: C
+
+Q20.
+
+From a CCEE perspective, misuse of new instead of override primarily breaks:
+A) Compilation
+B) Encapsulation
+C) Runtime polymorphism
+D) Memory allocation
+
+Answer: C
+---------------------------------------------------------------------------------------
+Session 5: Interfaces, Operator Overloading, IDisposable, IComparable
+Q1.
+
+An interface in C# is primarily used to:
+A) Share implementation code
+B) Define a contract without implementation
+C) Store data
+D) Replace abstract classes
+
+Answer: B
+
+Q2.
+
+Which of the following can an interface contain?
+A) Instance fields
+B) Constructors
+C) Method declarations
+D) Destructors
+
+Answer: C
+
+Q3.
+
+Which feature of C# allows a class to implement multiple interfaces?
+A) Polymorphism
+B) Multiple inheritance support
+C) Interface-based inheritance
+D) Method overloading
+
+Answer: C
+
+Q4.
+
+A class implementing an interface must:
+A) Implement only one method
+B) Implement all interface members
+C) Implement only public members
+D) Implement default methods only
+
+Answer: B
+
+Q5.
+
+Interface members are implicitly:
+A) private
+B) protected
+C) internal
+D) public
+
+Answer: D
+
+Q6.
+
+Explicit interface implementation is mainly used to:
+A) Improve performance
+B) Hide interface methods from class users
+C) Resolve method name conflicts
+D) Enable inheritance
+
+Answer: C
+
+Q7.
+
+Which syntax is used for explicit interface implementation?
+A) public void Method()
+B) override void Method()
+C) InterfaceName.Method()
+D) new void Method()
+
+Answer: C
+
+Q8.
+
+When a method is implemented explicitly from an interface, it can be accessed:
+A) Directly through the class object
+B) Only through the interface reference
+C) Through base class
+D) Using reflection only
+
+Answer: B
+
+Q9.
+
+Interface inheritance allows:
+A) Classes to inherit multiple classes
+B) Interfaces to inherit from other interfaces
+C) Interfaces to inherit from classes
+D) Methods to inherit implementations
+
+Answer: B
+
+Q10.
+
+Default interface methods were introduced to:
+A) Improve runtime performance
+B) Allow method implementations in interfaces
+C) Replace abstract classes
+D) Avoid garbage collection
+
+Answer: B
+
+Q11.
+
+Which statement about default interface methods is TRUE?
+A) They must be overridden by implementing classes
+B) They cannot have implementations
+C) They provide backward compatibility
+D) They break interface contracts
+
+Answer: C
+
+Q12.
+
+Operator overloading in C# allows:
+A) Creating new operators
+B) Changing operator precedence
+C) Defining operator behavior for user-defined types
+D) Overloading all operators
+
+Answer: C
+
+Q13.
+
+Which of the following operators cannot be overloaded?
+A) +
+B) ==
+C) []
+D) . (dot)
+
+Answer: D
+
+Q14.
+
+Operator overloading methods must always be declared as:
+A) virtual
+B) private
+C) static
+D) abstract
+
+Answer: C
+
+Q15.
+
+The primary purpose of IDisposable is to:
+A) Improve performance
+B) Release unmanaged resources
+C) Enable garbage collection
+D) Support inheritance
+
+Answer: B
+
+Q16.
+
+The recommended way to ensure Dispose() is called automatically is by using:
+A) Destructor
+B) try-catch block
+C) using statement
+D) finally block only
+
+Answer: C
+
+Q17.
+
+Which interface is used to define a default sort order for objects?
+A) IDisposable
+B) IEnumerable
+C) IComparable
+D) IEquatable
+
+Answer: C
+
+Q18.
+
+The CompareTo() method returns:
+A) true or false
+B) An object
+C) An integer indicating order
+D) A string
+
+Answer: C
+
+Q19.
+
+Which return value from CompareTo() indicates that the current object is greater than the other object?
+A) 0
+B) Negative value
+C) Positive value
+D) null
+
+Answer: C
+
+Q20.
+
+From a CCEE perspective, interfaces are preferred over abstract classes when:
+A) Code reuse is required
+B) Multiple inheritance is required
+C) State management is required
+D) Performance optimization is required
+
+Answer: B
+---------------------------------------------------------------------------------------
+Session 6: Value Types, Nullable Types, Arrays, Indexers
+Q1.
+
+Which of the following is a value type in C#?
+A) class
+B) interface
+C) struct
+D) delegate
+
+Answer: C
+
+Q2.
+
+Value types are generally stored on the:
+A) Heap only
+B) Stack (or inline in containing type)
+C) GAC
+D) AppDomain
+
+Answer: B
+
+Q3.
+
+Which statement correctly differentiates value and reference types?
+A) Value types are accessed via references
+B) Reference types are copied by value
+C) Value types are copied by value
+D) Reference types cannot be null
+
+Answer: C
+
+Q4.
+
+An enum in C# is primarily used to represent:
+A) Objects
+B) Named constants
+C) Collections
+D) Delegates
+
+Answer: B
+
+Q5.
+
+The default underlying type of an enum is:
+A) byte
+B) short
+C) int
+D) long
+
+Answer: C
+
+Q6.
+
+Which keyword allows a method to modify the caller’s variable by reference?
+A) var
+B) params
+C) ref
+D) in
+
+Answer: C
+
+Q7.
+
+The out keyword differs from ref because out:
+A) Does not require initialization before method call
+B) Cannot modify the variable
+C) Works only with reference types
+D) Is used only for optional parameters
+
+Answer: A
+
+Q8.
+
+Which of the following is TRUE about ref parameters?
+A) They must be initialized before passing
+B) They cannot be modified inside the method
+C) They are passed by value
+D) They work only with classes
+
+Answer: A
+
+Q9.
+
+Nullable value types are declared using:
+A) ??
+B) ?
+C) ref
+D) out
+
+Answer: B
+
+Q10.
+
+Which statement about nullable value types is TRUE?
+A) They eliminate null reference exceptions entirely
+B) They allow value types to represent “no value”
+C) They work only with reference types
+D) They replace enums
+
+Answer: B
+
+Q11.
+
+The null-coalescing operator ?? is used to:
+A) Compare two objects
+B) Assign a value when the left operand is null
+C) Perform conditional branching
+D) Cast types safely
+
+Answer: B
+
+Q12.
+
+The ??= operator is best described as:
+A) Null comparison
+B) Null-coalescing assignment
+C) Bitwise assignment
+D) Conditional assignment
+
+Answer: B
+
+Q13.
+
+Which of the following correctly declares a single-dimensional array?
+A) int a;
+B) int[] a = new int[5];
+C) int a = new int[5];
+D) array<int> a;
+
+Answer: B
+
+Q14.
+
+A multidimensional array is best described as:
+A) An array of arrays
+B) A rectangular array
+C) A dynamic array
+D) A linked structure
+
+Answer: B
+
+Q15.
+
+A jagged array is:
+A) A fixed rectangular structure
+B) A multidimensional array
+C) An array of arrays
+D) A collection
+
+Answer: C
+
+Q16.
+
+Which class provides static methods for array operations like sorting and searching?
+A) System.Collections
+B) System.Array
+C) System.Linq
+D) System.Object
+
+Answer: B
+
+Q17.
+
+Which of the following is TRUE about arrays in C#?
+A) Arrays are value types
+B) Arrays are reference types
+C) Arrays cannot store reference types
+D) Arrays are always jagged
+
+Answer: B
+
+Q18.
+
+Indices and ranges in C# allow:
+A) Dynamic resizing of arrays
+B) Safe slicing of sequences
+C) Thread synchronization
+D) Reflection over arrays
+
+Answer: B
+
+Q19.
+
+The ^ operator in index expressions represents:
+A) Bitwise XOR
+B) Index from the start
+C) Index from the end
+D) Range separator
+
+Answer: C
+
+Q20.
+
+An indexer in C# enables:
+A) Iteration over collections
+B) Object access using array-like syntax
+C) Method overloading
+D) Runtime type inspection
+
+Answer: B
+---------------------------------------------------------------------------------------
+Session 7: Generics, Collections, Core Interfaces, Tuples
+Q1.
+
+The primary objective of using generics in C# is to:
+A) Reduce runtime memory usage
+B) Improve compile-time type safety
+C) Simplify UI development
+D) Enable multithreading
+
+Answer: B
+
+Q2.
+
+A generic class in C# is defined using:
+A) angle brackets < >
+B) square brackets [ ]
+C) parentheses ( )
+D) curly braces { }
+
+Answer: A
+
+Q3.
+
+Which of the following is a valid generic class declaration?
+A) class MyClass(int T)
+B) class MyClass[T]
+C) class MyClass<T>
+D) class<T> MyClass
+
+Answer: C
+
+Q4.
+
+Generic methods allow:
+A) Multiple return values
+B) Type parameterization at method level
+C) Runtime type checking only
+D) Avoiding interfaces
+
+Answer: B
+
+Q5.
+
+Generic constraints are used to:
+A) Improve execution speed
+B) Restrict the types allowed for type parameters
+C) Replace inheritance
+D) Enforce runtime polymorphism
+
+Answer: B
+
+Q6.
+
+Which constraint ensures a type parameter must be a reference type?
+A) where T : struct
+B) where T : new()
+C) where T : class
+D) where T : base
+
+Answer: C
+
+Q7.
+
+Which constraint ensures that a type parameter must have a parameterless constructor?
+A) struct
+B) class
+C) new()
+D) default
+
+Answer: C
+
+Q8.
+
+Non-generic collections store elements as:
+A) Strongly typed values
+B) Generic types
+C) Objects
+D) Value types only
+
+Answer: C
+
+Q9.
+
+Which disadvantage is associated with non-generic collections?
+A) Lack of flexibility
+B) Increased memory usage
+C) Boxing and unboxing overhead
+D) Inability to store reference types
+
+Answer: C
+
+Q10.
+
+Which interface represents the base for all collection interfaces in .NET?
+A) IList
+B) IDictionary
+C) IEnumerable
+D) ICollection
+
+Answer: C
+
+Q11.
+
+The primary purpose of ICollection<T> is to provide:
+A) Indexed access
+B) Key-value access
+C) Basic add, remove, and count operations
+D) Sorting functionality
+
+Answer: C
+
+Q12.
+
+Which interface provides indexed access to elements?
+A) ICollection
+B) IEnumerable
+C) IList
+D) IDictionary
+
+Answer: C
+
+Q13.
+
+Which interface is specifically designed for key-value pair collections?
+A) IList
+B) ICollection
+C) IDictionary
+D) IEnumerable
+
+Answer: C
+
+Q14.
+
+Which collection is best suited when fast lookup by key is required?
+A) List
+B) Stack
+C) Queue
+D) Dictionary
+
+Answer: D
+
+Q15.
+
+Which method is mandatory to implement when using IEnumerable?
+A) Add()
+B) Remove()
+C) GetEnumerator()
+D) Count()
+
+Answer: C
+
+Q16.
+
+The foreach loop internally uses which interface?
+A) IList
+B) ICollection
+C) IEnumerable
+D) IDictionary
+
+Answer: C
+
+Q17.
+
+Which of the following is TRUE about generic collections?
+A) They store data as objects
+B) They require explicit casting
+C) They eliminate boxing for value types
+D) They are slower than non-generic collections
+
+Answer: C
+
+Q18.
+
+Tuples in C# are primarily used to:
+A) Store collections of unknown size
+B) Return multiple values from a method
+C) Replace classes
+D) Enable multithreading
+
+Answer: B
+
+Q19.
+
+Which namespace provides tuple support in modern C#?
+A) System.Collections
+B) System.Linq
+C) System
+D) System.Tuple
+
+Answer: C
+
+Q20.
+
+From a CCEE perspective, generics are preferred over object-based code because generics:
+A) Reduce application size
+B) Improve code readability only
+C) Provide type safety and performance benefits
+D) Eliminate the need for collections
+
+Answer: C
+---------------------------------------------------------------------------------------
+Session 8: Delegates, Multicast Delegates, Action, Func, Predicate, Anonymous Methods, Lambdas
+Q1.
+
+A delegate in C# is best described as:
+A) A class that stores data
+B) A type-safe reference to a method
+C) A runtime thread
+D) A collection
+
+Answer: B
+
+Q2.
+
+Delegates primarily enable which programming concept?
+A) Encapsulation
+B) Inheritance
+C) Callback mechanisms
+D) Data persistence
+
+Answer: C
+
+Q3.
+
+Which of the following is TRUE about delegates?
+A) They can reference only static methods
+B) They can reference methods with matching signatures
+C) They store method implementations
+D) They cannot be passed as parameters
+
+Answer: B
+
+Q4.
+
+A multicast delegate is one that:
+A) Calls methods in parallel
+B) References multiple methods
+C) Returns multiple values
+D) Executes asynchronously
+
+Answer: B
+
+Q5.
+
+When a multicast delegate is invoked, the methods are executed:
+A) Randomly
+B) In parallel
+C) Sequentially in the order added
+D) In reverse order
+
+Answer: C
+
+Q6.
+
+If a multicast delegate has a return type, the returned value is:
+A) A collection of all return values
+B) The return value of the first method
+C) The return value of the last method executed
+D) Undefined
+
+Answer: C
+
+Q7.
+
+Which operator is used to combine delegates?
+A) =
+B) *
+C) +
+D) &
+
+Answer: C
+
+Q8.
+
+Which operator is used to remove a method from a delegate’s invocation list?
+A) -
+B) /
+C) !
+D) %
+
+Answer: A
+
+Q9.
+
+The Action delegate represents a method that:
+A) Returns a value
+B) Returns void
+C) Takes no parameters only
+D) Is always anonymous
+
+Answer: B
+
+Q10.
+
+The Func delegate differs from Action because Func:
+A) Cannot take parameters
+B) Always returns a value
+C) Is used only for events
+D) Is non-generic
+
+Answer: B
+
+Q11.
+
+The last generic type parameter of Func<T1, T2, TResult> represents:
+A) Input parameter
+B) Constraint
+C) Return type
+D) Delegate name
+
+Answer: C
+
+Q12.
+
+The Predicate<T> delegate always returns:
+A) void
+B) int
+C) bool
+D) object
+
+Answer: C
+
+Q13.
+
+Anonymous methods are methods that:
+A) Must be static
+B) Have no name
+C) Must return void
+D) Cannot access local variables
+
+Answer: B
+
+Q14.
+
+Which of the following is TRUE about anonymous methods?
+A) They cannot be assigned to delegates
+B) They cannot capture local variables
+C) They reduce the need for separate method definitions
+D) They must be public
+
+Answer: C
+
+Q15.
+
+Lambda expressions in C# are primarily used to:
+A) Replace classes
+B) Write inline anonymous functions
+C) Define interfaces
+D) Implement inheritance
+
+Answer: B
+
+Q16.
+
+Which symbol is used to separate parameters and body in a lambda expression?
+A) :
+B) =>
+C) ->
+D) ::
+
+Answer: B
+
+Q17.
+
+Which of the following lambda expressions is syntactically valid?
+A) (x, y) -> x + y
+B) (x, y) => x + y
+C) x, y => return x + y
+D) (x + y) => z
+
+Answer: B
+
+Q18.
+
+Lambda expressions are most commonly used with:
+A) Threads
+B) LINQ queries
+C) Assemblies
+D) AppDomains
+
+Answer: B
+
+Q19.
+
+Which feature allows lambda expressions to access variables from the enclosing scope?
+A) Boxing
+B) Inheritance
+C) Closures
+D) Reflection
+
+Answer: C
+
+Q20.
+
+From a CCEE perspective, delegates are foundational because they underpin:
+A) Garbage Collection
+B) Events and LINQ
+C) Assembly loading
+D) Memory allocation
+
+Answer: B
+---------------------------------------------------------------------------------------
+Session 9: Exception Handling, Custom Exceptions, Events
+Q1.
+
+An exception in C# represents:
+A) A compilation error
+B) A runtime abnormal condition
+C) A syntax violation
+D) A logical warning
+
+Answer: B
+
+Q2.
+
+Which keyword is used to explicitly raise an exception?
+A) catch
+B) finally
+C) throw
+D) throws
+
+Answer: C
+
+Q3.
+
+The try block should contain:
+A) Error handling logic
+B) Cleanup code only
+C) Code that may cause an exception
+D) Event declarations
+
+Answer: C
+
+Q4.
+
+The catch block is used to:
+A) Prevent compilation
+B) Handle runtime exceptions
+C) Allocate memory
+D) Release unmanaged resources
+
+Answer: B
+
+Q5.
+
+Which block is executed regardless of whether an exception occurs?
+A) try
+B) catch
+C) finally
+D) throw
+
+Answer: C
+
+Q6.
+
+Multiple catch blocks are typically used to:
+A) Improve performance
+B) Handle different exception types
+C) Avoid finally block
+D) Replace try block
+
+Answer: B
+
+Q7.
+
+Which catch block should appear first?
+A) General exception
+B) Specific exception
+C) Any exception
+D) finally block
+
+Answer: B
+
+Q8.
+
+What happens if an exception is not handled?
+A) It is ignored
+B) CLR terminates the application
+C) It is logged automatically
+D) It is retried
+
+Answer: B
+
+Q9.
+
+Which of the following is considered a best practice in exception handling?
+A) Catch all exceptions using Exception
+B) Swallow exceptions silently
+C) Catch only what you can handle
+D) Use exceptions for normal control flow
+
+Answer: C
+
+Q10.
+
+Which of the following is NOT recommended?
+A) Logging exceptions
+B) Throwing exceptions from constructors
+C) Using exceptions for expected flow
+D) Cleaning resources in finally
+
+Answer: C
+
+Q11.
+
+A user-defined exception class should inherit from:
+A) Object
+B) Error
+C) Exception
+D) Application
+
+Answer: C
+
+Q12.
+
+Why should custom exception classes be created?
+A) To improve performance
+B) To represent domain-specific error conditions
+C) To replace logging
+D) To avoid using built-in exceptions
+
+Answer: B
+
+Q13.
+
+Which constructor is recommended to be implemented in a custom exception?
+A) Default constructor only
+B) Constructor with message
+C) Constructor with message and inner exception
+D) All of the above
+
+Answer: D
+
+Q14.
+
+An inner exception is used to:
+A) Hide the original error
+B) Improve performance
+C) Preserve original exception details
+D) Terminate the application
+
+Answer: C
+
+Q15.
+
+Events in C# are based on which core language feature?
+A) Interfaces
+B) Delegates
+C) Classes
+D) Tasks
+
+Answer: B
+
+Q16.
+
+An event represents which design pattern?
+A) Singleton
+B) Factory
+C) Observer (Publisher-Subscriber)
+D) Adapter
+
+Answer: C
+
+Q17.
+
+Which keyword is used to declare an event?
+A) delegate
+B) action
+C) event
+D) raise
+
+Answer: C
+
+Q18.
+
+Events are typically raised:
+A) By subscribers
+B) Automatically by CLR
+C) By the publisher class
+D) By interface
+
+Answer: C
+
+Q19.
+
+Which access does the event keyword enforce?
+A) Complete public access
+B) Direct invocation by subscribers
+C) Controlled add/remove subscription
+D) Thread-safe execution
+
+Answer: C
+
+Q20.
+
+From a CCEE standpoint, the main advantage of using events is:
+A) Reduced memory usage
+B) Loose coupling between components
+C) Faster execution
+D) Easier garbage collection
+
+Answer: B
+---------------------------------------------------------------------------------------
+Session 10: Anonymous Types, Extension Methods, Partial Classes/Methods, LINQ, PLINQ
+Q1.
+
+Anonymous types in C# are primarily used to:
+A) Create reusable data models
+B) Store temporary data with read-only properties
+C) Replace classes permanently
+D) Enable inheritance
+
+Answer: B
+
+Q2.
+
+Which statement about anonymous types is TRUE?
+A) They can have methods
+B) Their properties are mutable
+C) They are created using the new keyword
+D) They support inheritance
+
+Answer: C
+
+Q3.
+
+Anonymous type properties are:
+A) Private
+B) Protected
+C) Read-only
+D) Static
+
+Answer: C
+
+Q4.
+
+Extension methods allow developers to:
+A) Modify CLR behavior
+B) Add methods to existing types without inheritance
+C) Override existing methods
+D) Add fields to classes
+
+Answer: B
+
+Q5.
+
+An extension method must be declared:
+A) Inside a class only
+B) Inside a static class
+C) Inside an interface
+D) Inside a namespace only
+
+Answer: B
+
+Q6.
+
+Which keyword is used to specify the type being extended in an extension method?
+A) ref
+B) out
+C) this
+D) base
+
+Answer: C
+
+Q7.
+
+Partial classes are primarily used to:
+A) Improve runtime performance
+B) Split a class definition across multiple files
+C) Enable multiple inheritance
+D) Restrict access
+
+Answer: B
+
+Q8.
+
+Which scenario most commonly uses partial classes?
+A) Threading logic
+B) Auto-generated code separation
+C) Exception handling
+D) File I/O
+
+Answer: B
+
+Q9.
+
+Partial methods:
+A) Must have implementation
+B) Must return a value
+C) Can be declared without implementation
+D) Can be public
+
+Answer: C
+
+Q10.
+
+If a partial method has no implementation, the compiler:
+A) Throws a runtime exception
+B) Generates a stub method
+C) Removes the call entirely
+D) Logs a warning
+
+Answer: C
+
+Q11.
+
+LINQ stands for:
+A) Logical Integrated Query
+B) Language Integrated Query
+C) Linked Internal Query
+D) Linear Query
+
+Answer: B
+
+Q12.
+
+LINQ to Objects operates on:
+A) Databases only
+B) XML only
+C) In-memory collections
+D) Files only
+
+Answer: C
+
+Q13.
+
+Which LINQ syntax resembles SQL?
+A) Method syntax
+B) Lambda syntax
+C) Query syntax
+D) Delegate syntax
+
+Answer: C
+
+Q14.
+
+Which LINQ syntax uses extension methods like Where() and Select()?
+A) Query syntax
+B) Method syntax
+C) Declarative syntax
+D) Imperative syntax
+
+Answer: B
+
+Q15.
+
+Deferred execution in LINQ means that a query is executed:
+A) At compile time
+B) At declaration
+C) When the result is enumerated
+D) Immediately after creation
+
+Answer: C
+
+Q16.
+
+Which of the following triggers execution of a deferred LINQ query?
+A) Defining the query
+B) Modifying the source collection
+C) Enumerating the query result
+D) Assigning the query to a variable
+
+Answer: C
+
+Q17.
+
+Which LINQ operator projects each element of a sequence into a new form?
+A) Where
+B) Select
+C) OrderBy
+D) GroupBy
+
+Answer: B
+
+Q18.
+
+PLINQ improves performance by:
+A) Reducing memory usage
+B) Executing queries sequentially
+C) Parallelizing query execution
+D) Avoiding deferred execution
+
+Answer: C
+
+Q19.
+
+PLINQ is most suitable for:
+A) IO-bound operations
+B) CPU-bound data processing
+C) UI rendering
+D) Database transactions
+
+Answer: B
+
+Q20.
+
+From a CCEE perspective, improper use of PLINQ may lead to:
+A) Compilation errors
+B) Increased complexity without performance gain
+C) Loss of type safety
+D) CLR crashes
+
+Answer: B
+---------------------------------------------------------------------------------------
+Session 11: Shared Assemblies, Custom Attributes, Reflection, File I/O & Streams
+Q1.
+
+A shared assembly in .NET is primarily intended to:
+A) Be used by a single application only
+B) Be deployed with each application separately
+C) Be reused across multiple applications
+D) Replace private assemblies
+
+Answer: C
+
+Q2.
+
+Shared assemblies are typically stored in the:
+A) Application folder
+B) System32 directory
+C) Global Assembly Cache (GAC)
+D) Bin directory
+
+Answer: C
+
+Q3.
+
+A strong name for an assembly mainly provides:
+A) Faster execution
+B) UI binding
+C) Versioning and security identity
+D) Memory optimization
+
+Answer: C
+
+Q4.
+
+Which of the following is required to create a shared assembly?
+A) CLS compliance
+B) Strong naming
+C) Partial class
+D) Reflection
+
+Answer: B
+
+Q5.
+
+Custom attributes in .NET are used to:
+A) Modify CLR behavior
+B) Store metadata about program elements
+C) Replace interfaces
+D) Improve performance
+
+Answer: B
+
+Q6.
+
+A custom attribute class must inherit from:
+A) Object
+B) Attribute
+C) Exception
+D) MarshalByRefObject
+
+Answer: B
+
+Q7.
+
+Attributes are typically applied to:
+A) Variables only
+B) Assemblies, classes, methods, properties
+C) Threads only
+D) Namespaces only
+
+Answer: B
+
+Q8.
+
+Which mechanism is used to read attribute information at runtime?
+A) JIT
+B) CTS
+C) Reflection
+D) GC
+
+Answer: C
+
+Q9.
+
+Reflection in .NET allows a program to:
+A) Compile code dynamically
+B) Inspect metadata and types at runtime
+C) Manage memory
+D) Replace the CLR
+
+Answer: B
+
+Q10.
+
+Which namespace is primarily used for reflection?
+A) System.IO
+B) System.Linq
+C) System.Reflection
+D) System.Runtime
+
+Answer: C
+
+Q11.
+
+Which reflection feature allows loading an assembly at runtime?
+A) Attribute scanning
+B) Assembly.Load()
+C) Type.GetType()
+D) GC.Collect()
+
+Answer: B
+
+Q12.
+
+Dynamic loading of assemblies is commonly used in:
+A) Static applications only
+B) Plugin-based architectures
+C) Console input handling
+D) Exception handling
+
+Answer: B
+
+Q13.
+
+Which class represents an assembly during reflection?
+A) Type
+B) MethodInfo
+C) Assembly
+D) Module
+
+Answer: C
+
+Q14.
+
+Which reflection object represents information about a method?
+A) PropertyInfo
+B) MethodInfo
+C) FieldInfo
+D) EventInfo
+
+Answer: B
+
+Q15.
+
+File I/O operations in .NET are primarily provided by which namespace?
+A) System.Text
+B) System.Net
+C) System.IO
+D) System.Data
+
+Answer: C
+
+Q16.
+
+Streams in .NET are used to:
+A) Store data permanently
+B) Transfer data sequentially
+C) Manage threads
+D) Perform LINQ queries
+
+Answer: B
+
+Q17.
+
+Which class is commonly used to read text files?
+A) FileStream
+B) StreamReader
+C) BinaryReader
+D) TextWriter
+
+Answer: B
+
+Q18.
+
+Which class is commonly used to write text files?
+A) StreamReader
+B) BinaryWriter
+C) StreamWriter
+D) FileInfo
+
+Answer: C
+
+Q19.
+
+Binary data is best handled using:
+A) StreamReader / StreamWriter
+B) TextReader / TextWriter
+C) BinaryReader / BinaryWriter
+D) FileInfo only
+
+Answer: C
+
+Q20.
+
+From a CCEE perspective, reflection should be used cautiously because it:
+A) Is syntactically complex
+B) Can impact performance and type safety
+C) Breaks compilation
+D) Prevents garbage collection
+
+Answer: B
+---------------------------------------------------------------------------------------
+Session 12: Threading, Synchronization, Tasks, async/await, TPL
+Q1.
+
+A thread in .NET represents:
+A) A process
+B) A lightweight unit of execution
+C) A memory block
+D) A CPU core
+
+Answer: B
+
+Q2.
+
+Which namespace provides threading support in .NET?
+A) System.Threading ✅
+B) System.Tasks
+C) System.Concurrent
+D) System.Runtime
+
+Answer: A
+
+Q3.
+
+The ThreadStart delegate is used when a thread method:
+A) Accepts parameters
+B) Returns a value
+C) Takes no parameters
+D) Is asynchronous
+
+Answer: C
+
+Q4.
+
+ParameterizedThreadStart is used to:
+A) Start background threads only
+B) Pass data to a thread method
+C) Synchronize threads
+D) Return values from threads
+
+Answer: B
+
+Q5.
+
+Which statement about the ThreadPool is TRUE?
+A) Threads must be created manually
+B) Threads are reused for multiple tasks
+C) It supports only one thread
+D) It replaces Tasks
+
+Answer: B
+
+Q6.
+
+The primary advantage of using ThreadPool is:
+A) Deterministic execution order
+B) Reduced overhead of thread creation
+C) Guaranteed thread affinity
+D) Automatic synchronization
+
+Answer: B
+
+Q7.
+
+Which keyword is used to synchronize access to a critical section?
+A) await
+B) async
+C) lock
+D) yield
+
+Answer: C
+
+Q8.
+
+The lock statement in C# is built on top of:
+A) Interlocked
+B) Monitor
+C) Mutex
+D) Semaphore
+
+Answer: B
+
+Q9.
+
+Which synchronization mechanism provides atomic operations?
+A) lock
+B) Monitor
+C) Interlocked
+D) Semaphore
+
+Answer: C
+
+Q10.
+
+A race condition occurs when:
+A) Threads execute sequentially
+B) Multiple threads access shared data without synchronization
+C) Threads are synchronized
+D) Tasks are awaited
+
+Answer: B
+
+Q11.
+
+Which type is used to represent an asynchronous operation in .NET?
+A) Thread
+B) Delegate
+C) Task
+D) Event
+
+Answer: C
+
+Q12.
+
+A Task differs from a Thread because a Task:
+A) Always creates a new OS thread
+B) Represents a unit of work, not a thread
+C) Cannot run in parallel
+D) Is synchronous by default
+
+Answer: B
+
+Q13.
+
+Which keyword marks a method as asynchronous?
+A) await
+B) async
+C) yield
+D) task
+
+Answer: B
+
+Q14.
+
+The await keyword is used to:
+A) Start a new thread
+B) Block the calling thread
+C) Asynchronously wait for a Task to complete
+D) Terminate a Task
+
+Answer: C
+
+Q15.
+
+Which return type is commonly used for async methods with no return value?
+A) void
+B) Task
+C) Thread
+D) Action
+
+Answer: B
+
+Q16.
+
+Which return type is preferred for async methods returning a value?
+A) object
+B) Task
+C) Task<T>
+D) ValueTask only
+
+Answer: C
+
+Q17.
+
+The Task Parallel Library (TPL) is designed to:
+A) Replace CLR
+B) Simplify parallel and concurrent programming
+C) Eliminate threading
+D) Handle file I/O
+
+Answer: B
+
+Q18.
+
+Which TPL feature enables parallel execution of loops?
+A) Task.Run
+B) Parallel.For / Parallel.ForEach
+C) async/await
+D) ThreadPool
+
+Answer: B
+
+Q19.
+
+Which of the following is a valid scenario for using async/await?
+A) CPU-bound tight loops
+B) Blocking UI thread operations
+C) I/O-bound operations like file or network access
+D) Constructor initialization
+
+Answer: C
+
+Q20.
+
+From a CCEE perspective, improper synchronization in multithreaded code primarily leads to:
+A) Compilation errors
+B) Deadlocks and race conditions
+C) Faster execution
+D) Better scalability
+
+Answer: B
+---------------------------------------------------------------------------------------
+Session 13: ASP.NET Core MVC Fundamentals, Controllers, Actions, ADO.NET
+Q1.
+
+ASP.NET Core MVC follows which architectural pattern?
+A) Layered
+B) Client–Server
+C) Model–View–Controller
+D) Event-Driven
+
+Answer: C
+
+Q2.
+
+In MVC, the primary responsibility of a Controller is to:
+A) Render UI directly
+B) Handle incoming HTTP requests
+C) Define database schema
+D) Manage session state only
+
+Answer: B
+
+Q3.
+
+An MVC Controller class must typically:
+A) Inherit from System.Object only
+B) Implement IController explicitly
+C) Inherit from Controller or ControllerBase
+D) Be declared as static
+
+Answer: C
+
+Q4.
+
+Action methods in a controller are invoked based on:
+A) Method overloading rules
+B) Routing configuration
+C) Reflection only
+D) Compilation order
+
+Answer: B
+
+Q5.
+
+Which attribute specifies that an action responds to HTTP GET requests?
+A) [Get]
+B) [HttpRequest]
+C) [HttpGet]
+D) [RouteGet]
+
+Answer: C
+
+Q6.
+
+Which attribute specifies that an action responds to HTTP POST requests?
+A) [Post]
+B) [HttpPost]
+C) [Send]
+D) [HttpPut]
+
+Answer: B
+
+Q7.
+
+The [NonAction] attribute is used to:
+A) Disable routing completely
+B) Prevent a method from being treated as an action
+C) Restrict HTTP verbs
+D) Enable authorization
+
+Answer: B
+
+Q8.
+
+Which return type allows an action to return multiple response formats?
+A) void
+B) string
+C) IActionResult
+D) Model
+
+Answer: C
+
+Q9.
+
+Which file typically configures services and middleware in ASP.NET Core?
+A) web.config
+B) Global.asax
+C) Program.cs
+D) App.config
+
+Answer: C
+
+Q10.
+
+The ASP.NET Core request pipeline is composed of:
+A) Controllers only
+B) Middleware components
+C) Views and Models
+D) CLR services
+
+Answer: B
+
+Q11.
+
+Which component maps URLs to controller actions?
+A) Model Binder
+B) View Engine
+C) Routing
+D) Middleware
+
+Answer: C
+
+Q12.
+
+ADO.NET is primarily used for:
+A) UI rendering
+B) ORM-based data access only
+C) Low-level database access
+D) Client-side validation
+
+Answer: C
+
+Q13.
+
+Which ADO.NET provider is recommended for SQL Server in .NET 6?
+A) System.Data.SqlClient
+B) Microsoft.Data.SqlClient
+C) OleDbClient
+D) OdbcClient
+
+Answer: B
+
+Q14.
+
+Which object in ADO.NET represents a connection to the database?
+A) Command
+B) DataAdapter
+C) Connection
+D) DataReader
+
+Answer: C
+
+Q15.
+
+Which object is used to execute SQL statements or stored procedures?
+A) DataSet
+B) DataTable
+C) Command
+D) DataReader
+
+Answer: C
+
+Q16.
+
+Which ADO.NET object provides forward-only, read-only access to data?
+A) DataSet
+B) DataTable
+C) DataAdapter
+D) DataReader
+
+Answer: D
+
+Q17.
+
+Which ADO.NET component acts as a bridge between a DataSet and the database?
+A) Connection
+B) Command
+C) DataAdapter
+D) Transaction
+
+Answer: C
+
+Q18.
+
+Asynchronous database command execution improves:
+A) Database schema design
+B) UI responsiveness and scalability
+C) Query syntax
+D) Data consistency
+
+Answer: B
+
+Q19.
+
+Which method is used to execute a command asynchronously?
+A) Execute()
+B) ExecuteNonQuery()
+C) ExecuteReaderAsync()
+D) RunAsync()
+
+Answer: C
+
+Q20.
+
+From a CCEE standpoint, using asynchronous connections and commands primarily helps to:
+A) Reduce code size
+B) Prevent SQL injection
+C) Improve application scalability
+D) Eliminate transactions
+
+Answer: C
+---------------------------------------------------------------------------------------
+Sessions 14 & 15: Views, Models, Razor, Validation, CRUD, MVC State Management
+Q1.
+
+In ASP.NET Core MVC, a Model primarily represents:
+A) UI layout
+B) Business/data logic
+C) Routing rules
+D) HTTP pipeline
+
+Answer: B
+
+Q2.
+
+A ViewModel is mainly used to:
+A) Map database tables directly
+B) Combine multiple models for a specific view
+C) Replace controllers
+D) Handle routing
+
+Answer: B
+
+Q3.
+
+Razor Views use which file extension?
+A) .html
+B) .aspx
+C) .cshtml
+D) .razoronly
+
+Answer: C
+
+Q4.
+
+Razor syntax allows mixing:
+A) SQL and HTML
+B) JavaScript and CSS
+C) C# and HTML
+D) XML and JSON
+
+Answer: C
+
+Q5.
+
+Which symbol is used in Razor to switch from HTML to C#?
+A) #
+B) $
+C) @
+D) %
+
+Answer: C
+
+Q6.
+
+HTML Helper methods in MVC are used to:
+A) Write JavaScript code
+B) Generate HTML elements programmatically
+C) Handle routing
+D) Manage sessions
+
+Answer: B
+
+Q7.
+
+Which HTML Helper is commonly used to generate a textbox?
+A) Html.LabelFor()
+B) Html.TextBoxFor()
+C) Html.DisplayFor()
+D) Html.ActionLink()
+
+Answer: B
+
+Q8.
+
+ViewBag is best described as:
+A) Strongly typed container
+B) Dynamic data container
+C) Session storage
+D) Database cache
+
+Answer: B
+
+Q9.
+
+Which statement about ViewBag is TRUE?
+A) It persists across requests
+B) It is strongly typed
+C) It exists only for the current request
+D) It stores data permanently
+
+Answer: C
+
+Q10.
+
+Data Annotations are primarily used for:
+A) Routing
+B) Validation
+C) Authentication
+D) Logging
+
+Answer: B
+
+Q11.
+
+Which attribute enforces a field to be mandatory?
+A) [Range]
+B) [StringLength]
+C) [Required]
+D) [Key]
+
+Answer: C
+
+Q12.
+
+Client-side validation in MVC improves:
+A) Database performance
+B) Server security only
+C) User experience and responsiveness
+D) Compilation speed
+
+Answer: C
+
+Q13.
+
+Server-side validation is necessary because:
+A) JavaScript is slow
+B) Client validation can be bypassed
+C) Razor does not support validation
+D) ViewModels are optional
+
+Answer: B
+
+Q14.
+
+A strongly-typed view is one that:
+A) Uses ViewBag only
+B) Is bound to a specific model type
+C) Uses partial views
+D) Avoids Razor syntax
+
+Answer: B
+
+Q15.
+
+Scaffolding in MVC is used to:
+A) Improve runtime speed
+B) Automatically generate CRUD code
+C) Manage sessions
+D) Secure controllers
+
+Answer: B
+
+Q16.
+
+CRUD stands for:
+A) Create, Read, Update, Delete
+B) Compile, Run, Update, Debug
+C) Create, Render, Use, Destroy
+D) Connect, Read, Upload, Download
+
+Answer: A
+
+Q17.
+
+Which MVC state management option persists data across one redirect?
+A) ViewBag
+B) ViewData
+C) TempData
+D) Session
+
+Answer: C
+
+Q18.
+
+Which state management technique stores data on the server for multiple requests?
+A) ViewBag
+B) TempData
+C) Session
+D) QueryString
+
+Answer: C
+
+Q19.
+
+Partial Views are mainly used to:
+A) Improve security
+B) Create reusable UI components
+C) Manage routing
+D) Handle validation
+
+Answer: B
+
+Q20.
+
+From a CCEE perspective, improper use of ViewBag over ViewModel mainly impacts:
+A) Compilation
+B) Type safety and maintainability
+C) Routing
+D) Garbage collection
+
+Answer: B
+---------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------
