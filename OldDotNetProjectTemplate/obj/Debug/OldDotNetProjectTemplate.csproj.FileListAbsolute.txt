@@ -1,8 +1,0 @@
-D:\.Net\OldDotNetProjectTemplate\bin\Debug\OldDotNetProjectTemplate.exe.config
-D:\.Net\OldDotNetProjectTemplate\bin\Debug\OldDotNetProjectTemplate.exe
-D:\.Net\OldDotNetProjectTemplate\bin\Debug\OldDotNetProjectTemplate.pdb
-D:\.Net\OldDotNetProjectTemplate\obj\Debug\OldDotNetProjectTemplate.csproj.AssemblyReference.cache
-D:\.Net\OldDotNetProjectTemplate\obj\Debug\OldDotNetProjectTemplate.csproj.CoreCompileInputs.cache
-D:\.Net\OldDotNetProjectTemplate\obj\Debug\OldDotNetProjectTemplate.exe
-D:\.Net\OldDotNetProjectTemplate\obj\Debug\OldDotNetProjectTemplate.pdb
-D:\.Net\OldDotNetProjectTemplate\obj\Debug\OldDotNetProjectTemplate.exe.config

@@ -1,4 +1,0 @@
-D:\.Net\CSharpDemo_2026\14_Demo_CMAthLib\obj\Debug\net8.0\14_Demo_CMAthLib.GeneratedMSBuildEditorConfig.editorconfig
-D:\.Net\CSharpDemo_2026\14_Demo_CMAthLib\obj\Debug\net8.0\14_Demo_CMAthLib.AssemblyInfoInputs.cache
-D:\.Net\CSharpDemo_2026\14_Demo_CMAthLib\obj\Debug\net8.0\14_Demo_CMAthLib.AssemblyInfo.cs
-D:\.Net\CSharpDemo_2026\14_Demo_CMAthLib\obj\Debug\net8.0\14_Demo_CMAthLib.csproj.CoreCompileInputs.cache
